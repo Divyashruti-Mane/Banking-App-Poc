@@ -1,0 +1,32 @@
+[
+  {
+    "id": "b1a1c1d1-e1f1-11e1-9b23-0800200c9a66",
+    "amount": 100.0,
+    "date": "2025-11-10T10:00:00Z",
+    "type": "deposit"
+  },
+  {
+    "id": "b2a2c2d2-e2f2-22e2-9b23-0800200c9a66",
+    "amount": -50.0,
+    "date": "2025-11-09T12:00:00Z",
+    "type": "withdrawal"
+  },
+  {
+    "id": "b3a3c3d3-e3f3-33e3-9b23-0800200c9a66",
+    "amount": -20.0,
+    "date": "2025-11-08T14:00:00Z",
+    "type": "transfer"
+  },
+  {
+    "id": "b4a4c4d4-e4f4-44e4-9b23-0800200c9a66",
+    "amount": 200.0,
+    "date": "2025-11-07T16:00:00Z",
+    "type": "deposit"
+  },
+  {
+    "id": "b5a5c5d5-e5f5-55e5-9b23-0800200c9a66",
+    "amount": -100.0,
+    "date": "2025-11-06T18:00:00Z",
+    "type": "withdrawal"
+  }
+]

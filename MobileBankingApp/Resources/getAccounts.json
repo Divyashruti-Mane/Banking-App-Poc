@@ -1,0 +1,22 @@
+{
+  "accountSummary": {
+    "accountNumber": "123456789",
+    "balance": 2500.75,
+    "accountType": "Current Account"
+  },
+  "transactions": [
+    {
+      "id": "1",
+      "date": "2025-11-10",
+      "amount": -50.00,
+      "description": "Grocery Store"
+    },
+    {
+      "id": "2",
+      "date": "2025-11-12",
+      "amount": 1500.00,
+      "description": "Salary Credit"
+    }
+  ]
+}
+

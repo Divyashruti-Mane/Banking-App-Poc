@@ -1,0 +1,441 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07359ABC2ED23EC8009D524D /* OAuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07359ABB2ED23EC8009D524D /* OAuthManager.swift */; };
+		07B102832EC8CC69000D00AE /* accounts.json in Resources */ = {isa = PBXBuildFile; fileRef = 07B102822EC8CC69000D00AE /* accounts.json */; };
+		07B102852EC8CC7C000D00AE /* transactions.json in Resources */ = {isa = PBXBuildFile; fileRef = 07B102842EC8CC7C000D00AE /* transactions.json */; };
+		424242424242424242424242 /* MobileBankingAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121212121212121212121212 /* MobileBankingAppApp.swift */; };
+		434343434343434343434343 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 161616161616161616161616 /* User.swift */; };
+		454545454545454545454545 /* Account.swift in Sources */ = {isa = PBXBuildFile; fileRef = 171717171717171717171717 /* Account.swift */; };
+		464646464646464646464646 /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181818181818181818181818 /* Transaction.swift */; };
+		474747474747474747474747 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 191919191919191919191919 /* AuthViewModel.swift */; };
+		494949494949494949494949 /* PaymentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 212121212121212121212121 /* PaymentViewModel.swift */; };
+		505050505050505050505050 /* TransactionsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 232323232323232323232323 /* TransactionsViewModel.swift */; };
+		515151515151515151515151 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 242424242424242424242424 /* LoginView.swift */; };
+		525252525252525252525252 /* RegistrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252525252525252525252525 /* RegistrationView.swift */; };
+		535353535353535353535353 /* AccountSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 262626262626262626262626 /* AccountSummaryView.swift */; };
+		545454545454545454545454 /* TransferWithinBankView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272727272727272727272727 /* TransferWithinBankView.swift */; };
+		565656565656565656565656 /* TransferToOtherBankView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 282828282828282828282828 /* TransferToOtherBankView.swift */; };
+		575757575757575757575757 /* AccountStatementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 292929292929292929292929 /* AccountStatementView.swift */; };
+		585858585858585858585858 /* RecentTransactionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303030303030303030303030 /* RecentTransactionsView.swift */; };
+		595959595959595959595959 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 313131313131313131313131 /* APIClient.swift */; };
+		606060606060606060606060 /* SecureStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 323232323232323232323232 /* SecureStorage.swift */; };
+		616161616161616161616161 /* MockService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 343434343434343434343434 /* MockService.swift */; };
+		626262626262626262626262 /* Endpoints.swift in Sources */ = {isa = PBXBuildFile; fileRef = 353535353535353535353535 /* Endpoints.swift */; };
+		636363636363636363636363 /* BiometricAuth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 363636363636363636363636 /* BiometricAuth.swift */; };
+		646464646464646464646464 /* Validators.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373737373737373737373737 /* Validators.swift */; };
+		656565656565656565656565 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 383838383838383838383838 /* Extensions.swift */; };
+		777777777777777777777777 /* AccountViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 202020202020202020202020 /* AccountViewModel.swift */; };
+		787878787878787878787878 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 757575757575575575757575 /* ContentView.swift */; };
+		898989898989898989898989 /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 808080808080808080808080 /* AuthManager.swift */; };
+		909090909090909090909090 /* PDFGeneratorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 919191919191919191919191 /* PDFGeneratorService.swift */; };
+		F1F1F1F1F1F1F1F1F1F1F1F1 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1G1G1G1G1G1G1G1G1G1G1G1 /* DesignSystem.swift */; };
+		F2F2F2F2F2F2F2F2F2F2F2F2 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = G2G2G2G2G2G2G2G2G2G2G2G2 /* PrimaryButton.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		071D66E12EC8864000B8F3B6 /* MobileBankingApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MobileBankingApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		07359ABB2ED23EC8009D524D /* OAuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OAuthManager.swift; sourceTree = "<group>"; };
+		07B1027B2EC8BC1A000D00AE /* getAccounts.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = getAccounts.json; sourceTree = "<group>"; };
+		07B102822EC8CC69000D00AE /* accounts.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = accounts.json; path = MobileBankingApp/Resources/accounts.json; sourceTree = "<group>"; };
+		07B102842EC8CC7C000D00AE /* transactions.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = transactions.json; path = MobileBankingApp/Resources/transactions.json; sourceTree = "<group>"; };
+		121212121212121212121212 /* MobileBankingAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileBankingAppApp.swift; sourceTree = "<group>"; };
+		131313131313131313131313 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		141414141414141414141414 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		151515151515151515151515 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		161616161616161616161616 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		171717171717171717171717 /* Account.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account.swift; sourceTree = "<group>"; };
+		181818181818181818181818 /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		191919191919191919191919 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		202020202020202020202020 /* AccountViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountViewModel.swift; sourceTree = "<group>"; };
+		212121212121212121212121 /* PaymentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaymentViewModel.swift; sourceTree = "<group>"; };
+		232323232323232323232323 /* TransactionsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionsViewModel.swift; sourceTree = "<group>"; };
+		242424242424242424242424 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		252525252525252525252525 /* RegistrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistrationView.swift; sourceTree = "<group>"; };
+		262626262626262626262626 /* AccountSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountSummaryView.swift; sourceTree = "<group>"; };
+		272727272727272727272727 /* TransferWithinBankView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferWithinBankView.swift; sourceTree = "<group>"; };
+		282828282828282828282828 /* TransferToOtherBankView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferToOtherBankView.swift; sourceTree = "<group>"; };
+		292929292929292929292929 /* AccountStatementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountStatementView.swift; sourceTree = "<group>"; };
+		303030303030303030303030 /* RecentTransactionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentTransactionsView.swift; sourceTree = "<group>"; };
+		313131313131313131313131 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		323232323232323232323232 /* SecureStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureStorage.swift; sourceTree = "<group>"; };
+		343434343434343434343434 /* MockService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockService.swift; sourceTree = "<group>"; };
+		353535353535353535353535 /* Endpoints.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Endpoints.swift; sourceTree = "<group>"; };
+		363636363636363636363636 /* BiometricAuth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricAuth.swift; sourceTree = "<group>"; };
+		373737373737373737373737 /* Validators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Validators.swift; sourceTree = "<group>"; };
+		383838383838383838383838 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		393939393939393939393939 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		404040404040404040404040 /* MobileBankingAppTests/MobileBankingAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileBankingAppTests/MobileBankingAppTests.swift; sourceTree = "<group>"; };
+		414141414141414141414141 /* MobileBankingAppUITests/MobileBankingAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileBankingAppUITests/MobileBankingAppUITests.swift; sourceTree = "<group>"; };
+		757575757575575575757575 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		808080808080808080808080 /* AuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthManager.swift; sourceTree = "<group>"; };
+		919191919191919191919191 /* PDFGeneratorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFGeneratorService.swift; sourceTree = "<group>"; };
+		G1G1G1G1G1G1G1G1G1G1G1G1 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		G2G2G2G2G2G2G2G2G2G2G2G2 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		07B1027A2EC8BBA4000D00AE /* OfflineResponse */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = OfflineResponse;
+			sourceTree = "<group>";
+		};
+		222222222222222222222222 = {
+			isa = PBXGroup;
+			children = (
+				07B102842EC8CC7C000D00AE /* transactions.json */,
+				07B102822EC8CC69000D00AE /* accounts.json */,
+				gggggggggggggggggggggggg /* MobileBankingApp */,
+				wwwwwwwwwwwwwwwwwwwwwwww /* MobileBankingAppTests */,
+				xxxxxxxxxxxxxxxxxxxxxxxx /* MobileBankingAppUITests */,
+				071D66E12EC8864000B8F3B6 /* MobileBankingApp.app */,
+			);
+			sourceTree = "<group>";
+		};
+		gggggggggggggggggggggggg /* MobileBankingApp */ = {
+			isa = PBXGroup;
+			children = (
+				hhhhhhhhhhhhhhhhhhhhhhhh /* MobileBankingApp */,
+			);
+			name = MobileBankingApp;
+			sourceTree = "<group>";
+		};
+		hhhhhhhhhhhhhhhhhhhhhhhh /* MobileBankingApp */ = {
+			isa = PBXGroup;
+			children = (
+				07B1027A2EC8BBA4000D00AE /* OfflineResponse */,
+				121212121212121212121212 /* MobileBankingAppApp.swift */,
+				131313131313131313131313 /* Info.plist */,
+				iiiiiiiiiiiiiiiiiiiiiiii /* Assets.xcassets */,
+				jjjjjjjjjjjjjjjjjjjjjjjj /* Resources */,
+				kkkkkkkkkkkkkkkkkkkkkkkk /* Models */,
+				llllllllllllllllllllllll /* ViewModels */,
+				mmmmmmmmmmmmmmmmmmmmmmmm /* Views */,
+				ssssssssssssssssssssssss /* Services */,
+				tttttttttttttttttttttttt /* Networking */,
+				uuuuuuuuuuuuuuuuuuuuuuuu /* Security */,
+				vvvvvvvvvvvvvvvvvvvvvvvv /* Utilities */,
+				757575757575575575757575 /* ContentView.swift */,
+				393939393939393939393939 /* LaunchScreen.storyboard */,
+			);
+			path = MobileBankingApp;
+			sourceTree = "<group>";
+		};
+		iiiiiiiiiiiiiiiiiiiiiiii /* Assets.xcassets */ = {
+			isa = PBXGroup;
+			children = (
+				141414141414141414141414 /* Assets.xcassets */,
+			);
+			name = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+		jjjjjjjjjjjjjjjjjjjjjjjj /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				151515151515151515151515 /* Localizable.strings */,
+				07B1027B2EC8BC1A000D00AE /* getAccounts.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		kkkkkkkkkkkkkkkkkkkkkkkk /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				161616161616161616161616 /* User.swift */,
+				171717171717171717171717 /* Account.swift */,
+				181818181818181818181818 /* Transaction.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		llllllllllllllllllllllll /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				191919191919191919191919 /* AuthViewModel.swift */,
+				202020202020202020202020 /* AccountViewModel.swift */,
+				212121212121212121212121 /* PaymentViewModel.swift */,
+				232323232323232323232323 /* TransactionsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		mmmmmmmmmmmmmmmmmmmmmmmm /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				nnnnnnnnnnnnnnnnnnnnnnnn /* Authentication */,
+				oooooooooooooooooooooooo /* Dashboard */,
+				pppppppppppppppppppppppp /* Payments */,
+				qqqqqqqqqqqqqqqqqqqqqqqq /* Statements */,
+				rrrrrrrrrrrrrrrrrrrrrrrr /* Transactions */,
+				DDDDDDDDDDDDDDDDDDDDDDDD /* Design */,
+				CCCCCCCCCCCCCCCCCCCCCCCC /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		nnnnnnnnnnnnnnnnnnnnnnnn /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				242424242424242424242424 /* LoginView.swift */,
+				252525252525252525252525 /* RegistrationView.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		oooooooooooooooooooooooo /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				262626262626262626262626 /* AccountSummaryView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		pppppppppppppppppppppppp /* Payments */ = {
+			isa = PBXGroup;
+			children = (
+				272727272727272727272727 /* TransferWithinBankView.swift */,
+				282828282828282828282828 /* TransferToOtherBankView.swift */,
+			);
+			path = Payments;
+			sourceTree = "<group>";
+		};
+		qqqqqqqqqqqqqqqqqqqqqqqq /* Statements */ = {
+			isa = PBXGroup;
+			children = (
+				292929292929292929292929 /* AccountStatementView.swift */,
+			);
+			path = Statements;
+			sourceTree = "<group>";
+		};
+		rrrrrrrrrrrrrrrrrrrrrrrr /* Transactions */ = {
+			isa = PBXGroup;
+			children = (
+				303030303030303030303030 /* RecentTransactionsView.swift */,
+			);
+			path = Transactions;
+			sourceTree = "<group>";
+		};
+		DDDDDDDDDDDDDDDDDDDDDDDD /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				G1G1G1G1G1G1G1G1G1G1G1G1 /* DesignSystem.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		CCCCCCCCCCCCCCCCCCCCCCCC /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				G2G2G2G2G2G2G2G2G2G2G2G2 /* PrimaryButton.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		ssssssssssssssssssssssss /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				313131313131313131313131 /* APIClient.swift */,
+				323232323232323232323232 /* SecureStorage.swift */,
+				343434343434343434343434 /* MockService.swift */,
+				808080808080808080808080 /* AuthManager.swift */,
+				919191919191919191919191 /* PDFGeneratorService.swift */,
+				07359ABB2ED23EC8009D524D /* OAuthManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		tttttttttttttttttttttttt /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				353535353535353535353535 /* Endpoints.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		uuuuuuuuuuuuuuuuuuuuuuuu /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				363636363636363636363636 /* BiometricAuth.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		vvvvvvvvvvvvvvvvvvvvvvvv /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				373737373737373737373737 /* Validators.swift */,
+				383838383838383838383838 /* Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		wwwwwwwwwwwwwwwwwwwwwwww /* MobileBankingAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				404040404040404040404040 /* MobileBankingAppTests/MobileBankingAppTests.swift */,
+			);
+			name = MobileBankingAppTests;
+			sourceTree = "<group>";
+		};
+		xxxxxxxxxxxxxxxxxxxxxxxx /* MobileBankingAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				414141414141414141414141 /* MobileBankingAppUITests/MobileBankingAppUITests.swift */,
+			);
+			name = MobileBankingAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		555555555555555555555555 /* MobileBankingApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 888888888888888888888888 /* Build configuration list for PBXNativeTarget "MobileBankingApp" */;
+			buildPhases = (
+				666666666666666666666666 /* Sources */,
+				07B102812EC8CBD9000D00AE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MobileBankingApp;
+			productName = MobileBankingApp;
+			productReference = 071D66E12EC8864000B8F3B6 /* MobileBankingApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		111111111111111111111111 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1330;
+			};
+			buildConfigurationList = 888888888888888888888888 /* Build configuration list for PBXNativeTarget "MobileBankingApp" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 222222222222222222222222;
+			productRefGroup = 222222222222222222222222;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				555555555555555555555555 /* MobileBankingApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		07B102812EC8CBD9000D00AE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07B102852EC8CC7C000D00AE /* transactions.json in Resources */,
+				07B102832EC8CC69000D00AE /* accounts.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		666666666666666666666666 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				424242424242424242424242 /* MobileBankingAppApp.swift in Sources */,
+				434343434343434343434343 /* User.swift in Sources */,
+				454545454545454545454545 /* Account.swift in Sources */,
+				464646464646464646464646 /* Transaction.swift in Sources */,
+				474747474747474747474747 /* AuthViewModel.swift in Sources */,
+				494949494949494949494949 /* PaymentViewModel.swift in Sources */,
+				505050505050505050505050 /* TransactionsViewModel.swift in Sources */,
+				515151515151515151515151 /* LoginView.swift in Sources */,
+				525252525252525252525252 /* RegistrationView.swift in Sources */,
+				535353535353535353535353 /* AccountSummaryView.swift in Sources */,
+				545454545454545454545454 /* TransferWithinBankView.swift in Sources */,
+				565656565656565656565656 /* TransferToOtherBankView.swift in Sources */,
+				575757575757575757575757 /* AccountStatementView.swift in Sources */,
+				585858585858585858585858 /* RecentTransactionsView.swift in Sources */,
+				595959595959595959595959 /* APIClient.swift in Sources */,
+				606060606060606060606060 /* SecureStorage.swift in Sources */,
+				616161616161616161616161 /* MockService.swift in Sources */,
+				626262626262626262626262 /* Endpoints.swift in Sources */,
+				636363636363636363636363 /* BiometricAuth.swift in Sources */,
+				646464646464646464646464 /* Validators.swift in Sources */,
+				656565656565656565656565 /* Extensions.swift in Sources */,
+				777777777777777777777777 /* AccountViewModel.swift in Sources */,
+				787878787878787878787878 /* ContentView.swift in Sources */,
+				898989898989898989898989 /* AuthManager.swift in Sources */,
+				909090909090909090909090 /* PDFGeneratorService.swift in Sources */,
+				07359ABC2ED23EC8009D524D /* OAuthManager.swift in Sources */,
+				F1F1F1F1F1F1F1F1F1F1F1F1 /* DesignSystem.swift in Sources */,
+				F2F2F2F2F2F2F2F2F2F2F2F2 /* PrimaryButton.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		999999999999999999999999 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = D4D96QV4MG;
+				INFOPLIST_FILE = MobileBankingApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.MobileBankingApp;
+				PRODUCT_NAME = MobileBankingApp;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		aaaaaaaaaaaaaaaaaaaaaaaa /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = D4D96QV4MG;
+				INFOPLIST_FILE = MobileBankingApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.MobileBankingApp;
+				PRODUCT_NAME = MobileBankingApp;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		888888888888888888888888 /* Build configuration list for PBXNativeTarget "MobileBankingApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				999999999999999999999999 /* Debug */,
+				aaaaaaaaaaaaaaaaaaaaaaaa /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 111111111111111111111111 /* Project object */;
+}

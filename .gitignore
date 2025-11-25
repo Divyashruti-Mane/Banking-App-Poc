@@ -1,0 +1,44 @@
+# Xcode
+build/
+*.pbxuser
+*.xcbkptlist
+*.xcworkspace/xcuserdata/
+xcuserdata/
+*.xcworkspace
+DerivedData/
+.DS_Store
+
+# Pods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# CocoaPods
+Podfile.lock
+
+# Swift Package Manager
+.build/
+.swiftpm/
+*.xcconfig
+
+# IDE
+.idea/
+*.swiftpm
+.vscode/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment
+.env
+.env.local
+
+# Misc
+*.log
+*.swp
+*~
+.DS_Store

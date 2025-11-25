@@ -1,0 +1,12 @@
+[
+  {
+    "accountNumber": "123456789",
+    "balance": 1000.00,
+    "accountType": "Savings"
+  },
+  {
+    "accountNumber": "987654321",
+    "balance": 2500.50,
+    "accountType": "Checking"
+  }
+]
